@@ -1,0 +1,32 @@
+{
+  "name": "silentroute-bnb",
+  "version": "1.0.0",
+  "description": "Zero-custody Confidential Intent Router, Anti-Correlation Split Planner & Receipt Auditor for BNB Smart Chain powered by NEAR Confidential Intents",
+  "type": "module",
+  "bin": {
+    "silentroute-bnb": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "cli": "node src/cli.mjs",
+    "smoke": "node src/cli.mjs smoke"
+  },
+  "keywords": [
+    "bnb-chain",
+    "bsc",
+    "near-intents",
+    "confidential-intents",
+    "privacy",
+    "defi",
+    "payments",
+    "anti-correlation"
+  ],
+  "author": "NullTrace Labs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
